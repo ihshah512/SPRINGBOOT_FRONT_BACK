@@ -1,0 +1,191 @@
+2026-05-06T20:07:19.489-04:00  INFO 23217 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Starting SentinelApiApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 23217 (/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar started by apple in /home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2)
+2026-05-06T20:07:19.492-04:00 DEBUG 23217 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Running with Spring Boot v3.4.5, Spring v6.2.6
+2026-05-06T20:07:19.493-04:00  INFO 23217 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-06T20:07:20.547-04:00  INFO 23217 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-06T20:07:20.619-04:00  INFO 23217 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 62 ms. Found 5 JPA repository interfaces.
+2026-05-06T20:07:21.408-04:00  INFO 23217 --- [sentinel-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-06T20:07:21.429-04:00  INFO 23217 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-06T20:07:21.430-04:00  INFO 23217 --- [sentinel-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-05-06T20:07:21.493-04:00  INFO 23217 --- [sentinel-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-06T20:07:21.494-04:00  INFO 23217 --- [sentinel-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1948 ms
+2026-05-06T20:07:21.749-04:00 ERROR 23217 --- [sentinel-api] [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthFilter' defined in URL [jar:nested:/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/mil/sentinel/sentinel_api/security/JwtAuthFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'userDetailsServiceImpl' defined in URL [jar:nested:/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/mil/sentinel/sentinel_api/security/UserDetailsServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in mil.sentinel.sentinel_api.repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2026-05-06T20:07:21.776-04:00  INFO 23217 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-06T20:07:21.781-04:00  WARN 23217 --- [sentinel-api] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-05-06T20:07:21.797-04:00  INFO 23217 --- [sentinel-api] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-06T20:07:21.817-04:00 ERROR 23217 --- [sentinel-api] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'spring.jpa.show-sql' to boolean:
+
+    Property: spring.jpa.show-sql
+    Value: "true           # Logs SQL to console (dev only)"
+    Origin: class path resource [application.properties] from sentinel-api-0.0.1-SNAPSHOT.jar - 24:21
+    Reason: failed to convert java.lang.String to boolean (caused by java.lang.IllegalArgumentException: Invalid boolean value 'true           # Logs SQL to console (dev only)')
+
+Action:
+
+Update your application's configuration
+
+2026-05-06T20:07:55.082-04:00  INFO 23258 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Starting SentinelApiApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 23258 (/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar started by apple in /home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2)
+2026-05-06T20:07:55.084-04:00 DEBUG 23258 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Running with Spring Boot v3.4.5, Spring v6.2.6
+2026-05-06T20:07:55.085-04:00  INFO 23258 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-06T20:07:56.115-04:00  INFO 23258 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-06T20:07:56.186-04:00  INFO 23258 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 5 JPA repository interfaces.
+2026-05-06T20:07:56.975-04:00  INFO 23258 --- [sentinel-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-06T20:07:56.986-04:00  INFO 23258 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-06T20:07:56.987-04:00  INFO 23258 --- [sentinel-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-05-06T20:07:57.030-04:00  INFO 23258 --- [sentinel-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-06T20:07:57.031-04:00  INFO 23258 --- [sentinel-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1882 ms
+2026-05-06T20:07:57.300-04:00 ERROR 23258 --- [sentinel-api] [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthFilter' defined in URL [jar:nested:/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/mil/sentinel/sentinel_api/security/JwtAuthFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'userDetailsServiceImpl' defined in URL [jar:nested:/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/mil/sentinel/sentinel_api/security/UserDetailsServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in mil.sentinel.sentinel_api.repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2026-05-06T20:07:57.330-04:00  INFO 23258 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-06T20:07:57.337-04:00  WARN 23258 --- [sentinel-api] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-05-06T20:07:57.356-04:00  INFO 23258 --- [sentinel-api] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-06T20:07:57.396-04:00 ERROR 23258 --- [sentinel-api] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'spring.jpa.show-sql' to boolean:
+
+    Property: spring.jpa.show-sql
+    Value: "true           # Logs SQL to console (dev only)"
+    Origin: class path resource [application.properties] from sentinel-api-0.0.1-SNAPSHOT.jar - 24:21
+    Reason: failed to convert java.lang.String to boolean (caused by java.lang.IllegalArgumentException: Invalid boolean value 'true           # Logs SQL to console (dev only)')
+
+Action:
+
+Update your application's configuration
+
+2026-05-06T20:10:22.761-04:00  INFO 23423 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Starting SentinelApiApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 23423 (/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar started by apple in /home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2)
+2026-05-06T20:10:22.762-04:00 DEBUG 23423 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Running with Spring Boot v3.4.5, Spring v6.2.6
+2026-05-06T20:10:22.763-04:00  INFO 23423 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-06T20:10:23.815-04:00  INFO 23423 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-06T20:10:23.866-04:00  INFO 23423 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 5 JPA repository interfaces.
+2026-05-06T20:10:24.716-04:00  INFO 23423 --- [sentinel-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-06T20:10:24.730-04:00  INFO 23423 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-06T20:10:24.731-04:00  INFO 23423 --- [sentinel-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-05-06T20:10:24.771-04:00  INFO 23423 --- [sentinel-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-06T20:10:24.771-04:00  INFO 23423 --- [sentinel-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1971 ms
+2026-05-06T20:10:25.007-04:00 ERROR 23423 --- [sentinel-api] [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthFilter' defined in URL [jar:nested:/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/mil/sentinel/sentinel_api/security/JwtAuthFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'userDetailsServiceImpl' defined in URL [jar:nested:/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar/!BOOT-INF/classes/!/mil/sentinel/sentinel_api/security/UserDetailsServiceImpl.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'userRepository' defined in mil.sentinel.sentinel_api.repository.UserRepository defined in @EnableJpaRepositories declared on JpaRepositoriesRegistrar.EnableJpaRepositoriesConfiguration: Cannot resolve reference to bean 'jpaSharedEM_entityManagerFactory' while setting bean property 'entityManager'
+2026-05-06T20:10:25.037-04:00  INFO 23423 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-06T20:10:25.042-04:00  WARN 23423 --- [sentinel-api] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-05-06T20:10:25.062-04:00  INFO 23423 --- [sentinel-api] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-06T20:10:25.085-04:00 ERROR 23423 --- [sentinel-api] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'spring.jpa.show-sql' to boolean:
+
+    Property: spring.jpa.show-sql
+    Value: "true           # Logs SQL to console (dev only)"
+    Origin: class path resource [application.properties] from sentinel-api-0.0.1-SNAPSHOT.jar - 24:21
+    Reason: failed to convert java.lang.String to boolean (caused by java.lang.IllegalArgumentException: Invalid boolean value 'true           # Logs SQL to console (dev only)')
+
+Action:
+
+Update your application's configuration
+
+2026-05-06T20:13:51.272-04:00  INFO 23563 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Starting SentinelApiApplication v0.0.1-SNAPSHOT using Java 17.0.18 with PID 23563 (/home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2/target/sentinel-api-0.0.1-SNAPSHOT.jar started by apple in /home/apple/Documents/CALUDE_SPRINGBOOT_PROJECT_MAY022026/Complete_Front_Back_End/sentinel-api-fixed2)
+2026-05-06T20:13:51.275-04:00 DEBUG 23563 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Running with Spring Boot v3.4.5, Spring v6.2.6
+2026-05-06T20:13:51.276-04:00  INFO 23563 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-06T20:13:52.357-04:00  INFO 23563 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-06T20:13:52.425-04:00  INFO 23563 --- [sentinel-api] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 5 JPA repository interfaces.
+2026-05-06T20:13:53.243-04:00  INFO 23563 --- [sentinel-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-06T20:13:53.256-04:00  INFO 23563 --- [sentinel-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-06T20:13:53.257-04:00  INFO 23563 --- [sentinel-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.40]
+2026-05-06T20:13:53.301-04:00  INFO 23563 --- [sentinel-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-06T20:13:53.302-04:00  INFO 23563 --- [sentinel-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1959 ms
+2026-05-06T20:13:53.654-04:00  INFO 23563 --- [sentinel-api] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-06T20:13:53.709-04:00  INFO 23563 --- [sentinel-api] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.13.Final
+2026-05-06T20:13:53.744-04:00  INFO 23563 --- [sentinel-api] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-06T20:13:53.966-04:00  INFO 23563 --- [sentinel-api] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-06T20:13:53.994-04:00  INFO 23563 --- [sentinel-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-06T20:13:54.279-04:00  INFO 23563 --- [sentinel-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1f547af8
+2026-05-06T20:13:54.280-04:00  INFO 23563 --- [sentinel-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-06T20:13:54.321-04:00  WARN 23563 --- [sentinel-api] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-06T20:13:54.341-04:00  INFO 23563 --- [sentinel-api] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 14.22
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-06T20:13:55.302-04:00  INFO 23563 --- [sentinel-api] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-06T20:13:55.392-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-06T20:13:55.393-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk4vj92ux8a2eehds1mdvmks473" of relation "app_users" does not exist, skipping
+2026-05-06T20:13:55.396-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-06T20:13:55.396-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukspsnwr241e9k9c8p5xl4k45ih" of relation "app_users" does not exist, skipping
+2026-05-06T20:13:55.399-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-06T20:13:55.399-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukmk5r0x3kxhykn8mac8np9ngla" of relation "missions" does not exist, skipping
+2026-05-06T20:13:55.402-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-06T20:13:55.402-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukpiyuuag0weq1wlodn7ggsm69p" of relation "personnel" does not exist, skipping
+2026-05-06T20:13:55.406-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-06T20:13:55.406-04:00  WARN 23563 --- [sentinel-api] [main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukofx66keruapi6vyqpv6f2or37" of relation "roles" does not exist, skipping
+2026-05-06T20:13:55.417-04:00  INFO 23563 --- [sentinel-api] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-06T20:13:55.807-04:00 DEBUG 23563 --- [sentinel-api] [main] m.s.sentinel_api.security.JwtAuthFilter  : Filter 'jwtAuthFilter' configured for use
+2026-05-06T20:13:55.858-04:00  INFO 23563 --- [sentinel-api] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-06T20:13:56.328-04:00  INFO 23563 --- [sentinel-api] [main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-05-06T20:13:56.328-04:00  WARN 23563 --- [sentinel-api] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-05-06T20:13:56.417-04:00  INFO 23563 --- [sentinel-api] [main] m.s.s.service.DataInitializerService     : Initializing SENTINEL default data...
+2026-05-06T20:13:56.593-04:00  INFO 23563 --- [sentinel-api] [main] m.s.s.service.DataInitializerService     : Created role: ROLE_ADMIN
+2026-05-06T20:13:56.599-04:00  INFO 23563 --- [sentinel-api] [main] m.s.s.service.DataInitializerService     : Created role: ROLE_OFFICER
+2026-05-06T20:13:56.606-04:00  INFO 23563 --- [sentinel-api] [main] m.s.s.service.DataInitializerService     : Created role: ROLE_ANALYST
+2026-05-06T20:13:56.610-04:00  INFO 23563 --- [sentinel-api] [main] m.s.s.service.DataInitializerService     : Created role: ROLE_VIEWER
+2026-05-06T20:13:56.720-04:00  INFO 23563 --- [sentinel-api] [main] m.s.s.service.DataInitializerService     : Default admin user created
+2026-05-06T20:13:56.768-04:00  WARN 23563 --- [sentinel-api] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-06T20:13:57.247-04:00  INFO 23563 --- [sentinel-api] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-05-06T20:13:57.364-04:00 DEBUG 23563 --- [sentinel-api] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CorsFilter, LogoutFilter, JwtAuthFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-05-06T20:13:57.828-04:00  INFO 23563 --- [sentinel-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-06T20:13:57.843-04:00  INFO 23563 --- [sentinel-api] [main] m.s.sentinel_api.SentinelApiApplication  : Started SentinelApiApplication in 7.258 seconds (process running for 7.713)
+2026-05-06T20:15:34.149-04:00  INFO 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-06T20:15:34.149-04:00  INFO 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-06T20:15:34.150-04:00  INFO 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-06T20:15:34.169-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-05-06T20:15:34.178-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:15:34.184-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:15:34.192-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-06T20:15:34.194-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:15:34.195-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-1] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:15:35.695-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-05-06T20:15:35.696-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:15:35.697-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:15:35.699-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-06T20:15:35.699-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-2] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:15:35.700-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-2] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:15:59.332-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-05-06T20:15:59.333-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:15:59.334-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:15:59.336-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-06T20:15:59.337-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:15:59.337-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-3] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:16:12.270-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-05-06T20:16:12.272-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:16:12.272-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-4] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:16:12.274-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-06T20:16:12.275-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:16:12.275-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-4] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:16:14.578-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /
+2026-05-06T20:16:14.580-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:16:14.580-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-5] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
+2026-05-06T20:16:14.582-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-05-06T20:16:14.583-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-5] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-05-06T20:16:14.584-04:00 DEBUG 23563 --- [sentinel-api] [http-nio-8080-exec-5] o.s.s.w.a.Http403ForbiddenEntryPoint     : Pre-authenticated entry point called. Rejecting access
